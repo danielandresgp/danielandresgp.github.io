@@ -20,7 +20,8 @@ author_profile: true
 ## Articles
 
 
-
+### 27. On the rarity of technological life under major evolutionary transitions [[Preprint]](https://danielandresgp.github.io/files/CollectiveLKA.pdf)
+&nbsp;&nbsp;&nbsp;&nbsp; _Proceedings of the National Academy of Sciences_ (Under review), 2026.
 
 ### 26. PRIM-cipal components analysis [[arχiv]](https://arxiv.org/pdf/2604.15538)
 &nbsp;&nbsp;&nbsp;&nbsp; _IEEE Transactions on Information Theory_ (Under review), 2026.
