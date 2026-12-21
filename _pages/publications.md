@@ -7,6 +7,12 @@ author_profile: true
 
 ## Working papers
 
+### 6. Ensemble models for bump hunting
+&nbsp;&nbsp;&nbsp;&nbsp; With Yanchen Chen 
+
+### 5. Risk controlled predictor correction under weak supervision: Partial identification and information projection
+&nbsp;&nbsp;&nbsp;&nbsp; With Ruixuan Zhu 
+
 ### 4. Coalescents: A review
 &nbsp;&nbsp;&nbsp;&nbsp; With Michele Ceccarelli and Luigi Ferraro
 
